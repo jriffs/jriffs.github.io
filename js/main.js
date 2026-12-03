@@ -1,11 +1,20 @@
 /* ---------- PROJECTS ---------- */
 const projects = [
   {
+    name: "Float",
+    desc: "Float is a mobile-first social DeFi app on Solana that lets groups track shared expenses and settle them instantly in stablecoins (USDC/EURC).  What sets it apart: groups can optionally deposit idle funds into a shared yield pool powered by Kamino. Accrued yield can later subsidize expenses — turning “who owes what” into 'our money worked for us.'",
+    tech: ["Solana", "Anchor", "DeFi", "MLH", "Hackathon", "Finalist"],
+    links: [["GitHub", "https://github.com/jriffs/Float-on-chain"], ["Live Demo", "https://68e32168.floatfinance.pages.dev"]],
+    image: "assets/screenshots/Float_App_Snapshot_Light.png",
+    chip: "float finance",
+    term: ["anchor program deploy", "# anchor program + dApp folder in root"]
+  },
+  {
     name: "Drip Token",
     desc: "An intentionally simple SPL token faucet on Solana Devnet. Per-user cooldown and daily limits, mint and transfer modes, built for clarity, safety and easy auditing.",
     tech: ["Solana", "Anchor", "dApp"],
-    links: [["GitHub", "https://github.com/jriffs/Drip-token"], ["Frontend dApp", "https://github.com/jriffs/Drip-token"]],
-    image: "assets/screenshots/drip-token.png",
+    links: [["GitHub", "https://github.com/jriffs/Drip-token"], ["Live Demo", "https://drip-token-frontend.mayjriffs97.workers.dev/"]],
+    image: "assets/screenshots/drip-token-frontend.png",
     chip: "drip-token",
     term: ["git clone github.com/jriffs/Drip-token", "# anchor program + dApp folder in root"]
   },
@@ -13,7 +22,7 @@ const projects = [
     name: "Solscope",
     desc: "A simple Vite app for querying any Solana devnet wallet.",
     tech: ["Web3", "Solana", "Vite"],
-    links: [["GitHub", "https://github.com/jriffs/solscope"]],
+    links: [["GitHub", "https://github.com/jriffs/solscope"], ["Live Demo", "https://solscope.mayjriffs97.workers.dev/"]],
     image: "assets/screenshots/solscope.png",
     chip: "solscope",
     term: ["git clone github.com/jriffs/solscope"]
@@ -26,7 +35,7 @@ const projects = [
     image: "assets/screenshots/voisascript.png",
     chip: "voisascript",
     term: ["git clone github.com/jriffs/Voisascript-Web-TypeScript"]
-  },
+  }/* ,
   {
     name: "100 Days of Solana",
     desc: "Submissions and experiments from the Major League Hacking challenge, including Anchor program development and wallet integrations.",
@@ -53,7 +62,7 @@ const projects = [
     image: "assets/screenshots/rust-cli.png",
     chip: "terminal",
     term: ["git clone github.com/jriffs/guessing_game"]
-  }
+  } */
 ];
 
 /* ---------- EXPERIENCE ---------- */
